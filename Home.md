@@ -2,11 +2,9 @@ Only some of the following documents are included here, more information about t
 
 这里仅包含下列部分文档，关于项目的更多信息可以查看 [README.md](https://github.com/Lifeni/status-page/blob/main/README.zh-CN.md) 。
 
-// TODO
-
-- How to apply UptimeRobot API?
+- [How to apply UptimeRobot API?](https://github.com/Lifeni/status-page/wiki/How-to-apply-UptimeRobot-API%3F)
   
-  如何申请 UptimeRobot API？
+  [如何申请 UptimeRobot API？](https://github.com/Lifeni/status-page/wiki/%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7-UptimeRobot-API%EF%BC%9F)
 
 - How do I deploy to my own server?
   
