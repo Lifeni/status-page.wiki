@@ -5,10 +5,6 @@ Only some of the following documents are included here, more information about t
  
 If you have any other questions, please feel free to create a new Issue and let me know.
 
-
-***
-
-
 这里仅包含下列部分文档，关于项目的更多信息可以查看 [README.md](https://github.com/Lifeni/status-page/blob/main/README.zh-CN.md) 。
 
 - [如何申请 UptimeRobot API？](https://github.com/Lifeni/status-page/wiki/%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7-UptimeRobot-API%EF%BC%9F)
