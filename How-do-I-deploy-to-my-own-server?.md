@@ -12,7 +12,7 @@ The application has only been tested on Node 12+ environments, and compatibility
 
 ## Get the source code
 
-You can get the most recent source code by [Clone](https://github.com/Lifeni/status-page.git) or by directly downloading the [zip file](https://github.com/Lifeni/status-page/archive/main.zip) You can get the most recent source code.
+You can get the most recent source code by [Clone](https://github.com/Lifeni/status-page.git) or by directly downloading the [zip file](https://github.com/Lifeni/status-page/archive/main.zip).
 
 It is also recommended to download the latest source code from [Release](https://github.com/Lifeni/status-page/releases), which is usually more stable.
 
