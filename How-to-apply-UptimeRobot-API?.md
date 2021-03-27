@@ -1,16 +1,16 @@
-## Table of contents
+### Table of contents
 
 - [Login or register UptimeRobot account](#login-or-register-uptimerobot-account)
 - [Add some monitors](#add-some-monitors)
 - [Get a Read-Only API key](#get-a-read-only-api-key)
 
-## Login or register UptimeRobot account
+### Login or register UptimeRobot account
 
 Go to [UptimeRobot official website](https://uptimerobot.com/) and login or register in the upper right corner.
 
 If you are already logged into your account, please see the next section.
 
-## Add some monitors
+### Add some monitors
 
 Go to [Dashboard page](https://uptimerobot.com/dashboard#mainDashboard), click `Add New Monitor` in the top left corner to add a Monitor.
 
@@ -32,7 +32,7 @@ You can create it by clicking the right button.
 
 ![Monitor Settings](https://file.lifeni.life/github/wiki/status-page/3.webp)
 
-## Get a Read-Only API key
+### Get a Read-Only API key
 
 Go to [Settings page](https://uptimerobot.com/dashboard#mySettings), at the end of the page, there is an `API Settings`, where there are three kinds of Key.
 
