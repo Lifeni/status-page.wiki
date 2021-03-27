@@ -1,21 +1,23 @@
+### Table of contents
+
 - [Runtime environment](#runtime-environment)
 - [Get the source code](#get-the-source-code)
-- [Installing dependencies and running them](#installing-dependencies-and-running-them)
-- [Modifying configuration files](#modifying-configuration-files)
+- [Install dependencies and run](#install-dependencies-and-run)
+- [Modify configuration files](#modify-configuration-files)
 
-## Runtime environment
+### Runtime environment
 
 Since the application uses server-side rendering, it requires Node.js to run.
 
 The application has only been tested on Node 12+ environments, and compatibility with older versions of Node is not guaranteed.
 
-## Get the source code
+### Get the source code
 
 You can get the most recent source code by [Clone](https://github.com/Lifeni/status-page.git) or by directly downloading the [zip file](https://github.com/Lifeni/status-page/archive/main.zip).
 
 It is also recommended to download the latest source code from [Release](https://github.com/Lifeni/status-page/releases), which is usually more stable.
 
-## Installing dependencies and running them
+### Install dependencies and run
 
 It is recommended to use Yarn for installation.
 
@@ -33,7 +35,7 @@ yarn start
 
 After that, open [http://localhost:3000](http://localhost:3000) and you can view the page.
 
-## Modifying configuration files
+### Modify configuration files
 
 You can change the configuration to your own by modifying `config.ts` in the project root directory, which requires a rebuild of the application to take effect.
 
