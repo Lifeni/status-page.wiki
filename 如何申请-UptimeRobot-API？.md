@@ -1,13 +1,16 @@
+### 目录
+
 - [登录或注册 UptimeRobot 账号](#登录或注册-uptimerobot-账号)
 - [添加 Monitor 来监控站点](#添加-monitor-来监控站点)
-- [获得 API](#获得-api)
+- [获得一个只读的 API Key](#获得一个只读的-api-key)
 
-
-## 登录或注册 UptimeRobot 账号
+### 登录或注册 UptimeRobot 账号
 
 进入 [UptimeRobot 官网](https://uptimerobot.com/)，右上角登录或者注册。
 
-## 添加 Monitor 来监控站点
+如果你已经登陆了账号，请看下一节。
+
+### 添加 Monitor 来监控站点
 
 进入 [Dashboard 页面](https://uptimerobot.com/dashboard#mainDashboard)，点击左上角 `Add New Monitor`，添加一个 Monitor。
 
@@ -27,7 +30,7 @@
 
 ![Monitor Settings](https://file.lifeni.life/github/wiki/status-page/3.webp)
 
-## 获得 API
+### 获得一个只读的 API Key
 
 进入 [设置页面](https://uptimerobot.com/dashboard#mySettings)，在页面最后，有一个 `API Settings`，其中有三种 Key。
 
