@@ -5,6 +5,8 @@
 
 ## Runtime environment
 
+Since the application uses server-side rendering, it requires Node.js to run.
+
 The application has only been tested on Node 12+ environments, and compatibility with older versions of Node is not guaranteed.
 
 ## Get the source code
