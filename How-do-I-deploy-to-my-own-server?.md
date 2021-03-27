@@ -27,8 +27,6 @@ yarn
 
 After the installation of the dependencies is complete you can build and start the application. Since the application uses server-side rendering, you need to use a port to start the service.
 
-The default port is 3000.
-
 ```shell
 yarn build
 yarn start
