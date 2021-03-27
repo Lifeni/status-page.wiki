@@ -1,6 +1,3 @@
-## 目录
-
-- [目录](#目录)
 - [登录或注册 UptimeRobot 账号](#登录或注册-uptimerobot-账号)
 - [添加 Monitor 来监控站点](#添加-monitor-来监控站点)
 - [获得 API](#获得-api)
