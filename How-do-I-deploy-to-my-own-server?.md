@@ -1,6 +1,3 @@
-## Table of Contents
-
-- [Table of Contents](#table-of-contents)
 - [Runtime environment](#runtime-environment)
 - [Get the source code](#get-the-source-code)
 - [Installing dependencies and running them](#installing-dependencies-and-running-them)
